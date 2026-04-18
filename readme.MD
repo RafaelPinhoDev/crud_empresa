@@ -18,6 +18,9 @@ Sistema de Gerenciamento (CRUD) desenvolvido para controle de Clientes, Produtos
 - **Funcionários:** Registro de equipe com cargo, data de admissão e salário.
 - **Interface Responsiva:** Navegação facilitada através de Navbar e Cards interativos na Home.
 
+## 💻 Site do Projeto
+**Acesse:** https://rafaelpinhodev.infinityfree.me/crud_empresa/index.php
+
 ## 📂 Estrutura do Projeto
 
 ```text
@@ -29,6 +32,7 @@ crud_empresa/
 ├── estilo.css      # Customizações de design e layout
 └── index.php       # Painel principal do sistema
 
+```
 
 📫 **Conecte-se Comigo:**  
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/rafaelsouzapinho)
